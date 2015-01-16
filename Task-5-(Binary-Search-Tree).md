@@ -17,7 +17,7 @@ The test for Task B mean to test the underlying data structure from Task A, too.
 
 ##### search
  * ``search`` outputs existent elements in the right format
- * ``search`` outputs nonexistent elements in the right format
+ * ``search`` outputs nonexistent elements in the right format (as well on an empty tree)
  * ``search`` outputs elements consistently to ``insert``
 
 ##### Error messages
