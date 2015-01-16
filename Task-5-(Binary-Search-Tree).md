@@ -3,7 +3,9 @@ The tests are written (thanks to Roman!) an roughly confirmed. People rethinking
 
 The test assert that:
 ## Test status
-### Task A
+### Task B
+The test for Task B mean to test the underlying data structure from Task A, too.
+
 #### Mandatory tests
 ##### Basic commands
 * ``quit`` works as expcected without any output
@@ -22,6 +24,6 @@ The test assert that:
 * the program outputs an error message for any faulty command line parameter
 
 #### Optional tests
-### Task B
+### Task C
 #### Mandatory tests
 #### Optional tests
