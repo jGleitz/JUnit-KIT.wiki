@@ -8,6 +8,7 @@ The test assert that:
 ##### Basic commands
 * ``quit`` works as expcected without any output
 * the program can be called without a command line parameter
+
 ##### Error messages
 * the program outputs an error message for any faulty command line parameter
 
