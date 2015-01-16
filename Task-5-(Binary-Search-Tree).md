@@ -10,6 +10,7 @@ The test assert that:
 * the program can be called without a command line parameter
 ##### Error messages
 * the program outputs an error message for any faulty command line parameter
+
 #### Optional tests
 ### Task B
 #### Mandatory tests
