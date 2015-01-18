@@ -1,6 +1,5 @@
 # Task 5
-The tests are written (thanks to Roman!) an roughly confirmed. People rethinking it would be appreciated. Contact us if you did so!<br>
-_This page is incomplete. Help completing it!_
+The tests are written (thanks to Roman!) an roughly confirmed. People rethinking it would be appreciated. Contact us if you did so!
 
 Run `CitiesInteractiveConsoleTest` for mandatory tests of Task B.<br>
 Run `OptionalCitiesInteractiveConsoleTest` for madatory and optional tests of Task B.<br>
@@ -13,10 +12,6 @@ The tests assert that:
 ### Task B
 
 #### Mandatory tests
-
-##### Traversing
- * the order of `info`'s is correct for the given command line argument
- * Providing no command line argument behaves exactly like providing `traverse=in-order`
 
 ##### Basic commands
 * ``quit`` works as expcected without any output
@@ -36,11 +31,20 @@ The tests assert that:
 ##### info
  * `info` behaves correcty on an emtpy tree
  * `info` has the correct output format
+ * the order of `info` is correct for the given command line argument
+ * providing no command line argument behaves exactly like providing `traverse=in-order`
 
 ##### Error messages
-* the program outputs an error message for any faulty command line parameter
+ * the program outputs an error message for any faulty command line parameter
 
 #### Optional tests
+
+##### Error messages
+ * an error message is printed if bad parameters are provided for `insert` and `search`
+ * the program continues to take commands and behaves correctly after an error message is printed
+
 ### Task C
 #### Mandatory tests
+**TODO**
 #### Optional tests
+**TODO**
