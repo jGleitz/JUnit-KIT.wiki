@@ -2,9 +2,9 @@
 The tests are written (thanks to Roman!) an roughly confirmed. People rethinking it would be appreciated. Contact us if you did so!
 
 Run `CitiesInteractiveConsoleTest` for mandatory tests of Task B.<br>
-Run `OptionalCitiesInteractiveConsoleTest` for madatory and optional tests of Task B.<br>
+Run `OptionalCitiesInteractiveConsoleTest` for mandatory and optional tests of Task B.<br>
 Run `BooksInteractiveConsoleTest` for mandatory tests of Task C.<br>
-Run `OptionalBooksInteractiveConsoleTest` for madatory and optional tests of Task C.<br>
+Run `OptionalBooksInteractiveConsoleTest` for mandatory and optional tests of Task C.<br>
 
 ## Test status
 
