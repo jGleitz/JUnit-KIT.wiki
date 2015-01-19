@@ -1,4 +1,4 @@
-# Writing tests
+# Writing test
 If you want to start writing tests, it's best to look at existing tests. Don't be afraid, just write something and commit a pull request.
 
 Nevertheless, we'll discuss some important things:
