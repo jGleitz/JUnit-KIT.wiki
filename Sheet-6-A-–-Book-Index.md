@@ -1,16 +1,16 @@
 # Sheet 6 Task A – Book Index
 
 ## Test Strings
-we collect test strings here. Please collaborate!
+We collect test strings here. Please collaborate!
 
 ### Correct console commands
-These console commands should be accepted by the tested program
+These console commands should be accepted.
 
 <pre>
 </pre>
 
 ### Bad console commands
-These console commands should return an error message.
+These console commands should prodcue an error message.
 
 <pre>
 "search"
