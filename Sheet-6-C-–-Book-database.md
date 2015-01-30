@@ -13,9 +13,10 @@ in the following cases, the program terminates and prints an error message. If i
  - an input file path cli parameter is passed that does not point to a file
 
 #### input file
- - the input file contains a generl syntax error
+ - the input file contains a general syntax error (bad characters, spaces, wrong placed comma)
  - the input file contains a wrong attribute name
  - the input file contains a malformed attribute value
+ - the input file contains an attribute dublicate
 
 ### Correct calls
 In the following cases, the program terminates and does not print anything. If it calls `System.exit(x)`, `x=0`.
