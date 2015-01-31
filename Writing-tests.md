@@ -6,6 +6,9 @@ Nevertheless, we'll discuss some important things:
 ## Documentation
 You'll find the [rendered Javadoc](http://jgleitz.github.io/JUnit-KIT/doc) of the project [here on our GitHub page](http://jgleitz.github.io/JUnit-KIT/doc), (and as well in the repository). **This should be your main source of information to write tests**.
 
+## Style
+Please make sure to stick to our [[Style Guidelines|Style-guidelines]]. It's important that others can read your code easily!
+
 ## JUnit
 We won't talk about JUnit too much here. [This article](http://www.vogella.com/tutorials/JUnit/article.html#unittesting) is a very good read for a well written, brief introduction. We will just show the most important elements: 
  * `@Test`: methods annotated with this will be run in a test run.
