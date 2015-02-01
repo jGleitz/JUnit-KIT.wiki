@@ -1,6 +1,9 @@
 Please collaborate!<br>
 [Open a new issue](https://github.com/jGleitz/JUnit-KIT/issues/new) if you have an idea for something that should be tested and tag it with the tag _proposal_.
 
+## Incomplete
+This page is incomplete! The test does way more than listed here. But I don't feel like updating it. If someone volunteers, feel free to do so! All other may just look into the Javadoc, nearly all tests are documented there.
+
 ## Asserted
 The following things are asserted by the test in the moment:
 
