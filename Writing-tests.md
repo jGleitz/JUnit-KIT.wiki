@@ -18,4 +18,4 @@ We won't talk about JUnit too much here. [This article](http://www.vogella.com/t
  * `is(T expected)`, `startsWith(T expected)`: construction methods for a `Matcher<T>`.
 
 ## Examples
-For examples, simply look in the existing code.
+For examples, simply look at existing tests.
