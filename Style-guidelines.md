@@ -9,7 +9,7 @@ Create exactly one method to test one thing.
 
 ## Use suites
 Tests with more than some hundred lines are getting very hard to read. Use [JUnit Test Suites](http://www.torsten-horn.de/techdocs/java-junit.htm#JUnitTest1-TestSuite) to split them up into multiple files.
- - Only put the test suite running all tests in the top level of your test
+ - Only put the test suite running all tests in the top level package of your test
  - Create a subpackage `subtests` for the different test classes.
 
 #### Examples:
