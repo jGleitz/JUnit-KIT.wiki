@@ -3,7 +3,8 @@
   * lines with duplicate semantic meaning
   * [The current `RecommendationSubtest#TASK_SHEET_INPUT_FILE`](https://github.com/jGleitz/JUnit-KIT/blob/983ea29dbd019f7db3cdebc46c5a120046300f36/src/final1/subtests/RecommendationSubtest.java#L17) does not contain any "backwards" relations, e.g. `operatingSystem contains CentOS5 ( id= 105)` (we should test both ways: have one relation first and the "backwards" relation after, and other way round)
   * Spacing: Try minimum amount of spaces (e.g. `CentOS5(id=105) contained-in operatingSystem`) and use more than one space where allowed, including padding the whole string (e.g. <code>&nbsp;&nbsp;&nbsp;CentOS5&nbsp;&nbsp;(&nbsp;&nbsp;&nbsp;id&nbsp;&nbsp;=&nbsp;&nbsp;105&nbsp;&nbsp;)&nbsp;&nbsp;&nbsp;&nbsp;contained-in&nbsp;&nbsp;operatingSystem&nbsp;&nbsp;&nbsp;</code>)
-  * Use the same product with different amounts of zeroes as ID suffix (e.g. `CentOS5 ( id= 00105) contained-in operatingSystem` and `CentOS5 (id=105) predecessor-of centos6(id=106)`, maybe test in both ways)
+  * Use the same product with different amounts of zeroes as ID suffix (e.g. `CentOS5 ( id= 00105) contained-in operatingSystem` and `CentOS5 (id=105) predecessor-of centos6(id=106)`, maybe test in both ways)  
+    [There will be no official testcase for the same issue on the `recommend` command](https://ilias.studium.kit.edu/ilias.php?ref_id=366572&cmdClass=ilobjforumgui&thr_pk=53302&pos_pk=196171&offset=0&cmd=viewThread&cmdNode=ed:5v&baseClass=ilRepositoryGUI#196171). However it is not clear if this applies to input file parsing as well.
   * Because it has been asked on ILIAS several times: Use `contains` as product/category name
   * Circles:
     * I'm not exactly sure, but I think the following is valid and not to be interpreted as a circle:
@@ -20,4 +21,4 @@ C(id=3) predecessor-of A(id=1)</pre>
   * Use invalid symbols in product/category names, e.g. umlauts, dashes and spaces
 * Command line arguments:
   * Zero or more than one arguments must result in error message and program exit with code `1`
-  * Passing nonreadable path (such as a non-existent file or a folder) must result in error message and program exit with code `1`
+  * Passing nonreadable path (such as a nonexistent file or a folder) must result in error message and program exit with code `1`
