@@ -17,3 +17,6 @@ C(id=3) predecessor-of A(id=1)</pre>
   * Spacing in between keywords, e.g. `i d=`
   * Try leaving out e.g. _subject_ or _object_
   * Use invalid symbols in product/category names, e.g. umlauts, dashes and spaces
+* Command line arguments:
+  * Zero or more than one arguments must result in error message and program exit with code `1`
+  * Passing nonreadable path (such as a non-existent file or a folder) must result in error message and program exit with code `1`
