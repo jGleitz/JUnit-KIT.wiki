@@ -6,4 +6,6 @@
 * Invalid input files:
  * Empty lines lead to errors (make sure to include a test with empty lines at the end too, because `FileInputHelper` apparently fails in such a case)
  * The keywords are case-sensitive, so `Id=` and `Contains` etc. must lead to errors
+ * Spacing in between keywords, e.g. `I d=`
  * Try leaving out e.g. _subject_ or _object_
+ * Use invalid symbols in product/category names, e.g. umlauts and spaces
