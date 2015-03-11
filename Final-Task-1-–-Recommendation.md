@@ -14,7 +14,8 @@ C(id=3) predecessor-of A(id=1)</pre>
       Should be a good fit for a test case, since originally I interpreted such a graph as a circle, however now that I read the ILIAS comments more closely, this could be valid. [Your thoughts?](https://github.com/jGleitz/JUnit-KIT/issues/35)
       * Test other circles that are valid because they consist of different edge types.
 * Invalid input files:
-  * Empty lines lead to errors (make sure to include a test with empty lines at the end too, because `FileInputHelper` apparently fails in such a case)
+  * Empty lines lead to errors (make sure to include a test with empty lines at the end too, because `FileInputHelper` apparently fails in such a case).  
+    What happens for a completely emtpy file (without any line break)?
   * The keywords are case-sensitive, so `Id=` and `Contains` etc. must lead to errors
   * Spacing in between keywords, e.g. `i d=`
   * Try leaving out e.g. _subject_ or _object_
