@@ -16,7 +16,7 @@ C(id=3) predecessor-of A(id=1)</pre>
   * Single-line input file
 * Invalid input files:
   * Empty lines lead to errors (make sure to include a test with empty lines at the end too, because `FileInputHelper` apparently fails in such a case).  
-    What happens for a completely emtpy file (without any line break)?
+    A completely emtpy file (without any line break) is a syntactic error (PDF says: "Die Datenbestand-Datei besteht aus einer oder mehreren Zeilen.").
   * The keywords are case-sensitive, so `Id=` and `Contains` etc. must lead to errors
   * Spacing in between keywords, e.g. `i d=`
   * Try leaving out e.g. _subject_ or _object_
