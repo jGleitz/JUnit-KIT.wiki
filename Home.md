@@ -6,7 +6,7 @@ We set up a very brief introduction, see [[Writing Tests|Writing-tests]]. Maybe 
 
 ## Development wiki
 These pages are used to keep track of development and collect test cases. Please read through them and collaborate your thoughts and test cases!
-* [[Final Task 1|Final-Task-1-–-Book-Recommendation]]
+* [[Final Task 1|Final-Task-1-–-Recommendation]]
 * [[Sheet 6 Task A|Sheet-6-A-–-Book-index]]
 * [[Sheet 6 Task C|Sheet-6-C-–-Book-database]]
 * [[Sheet 5|Sheet-5-(Binary-Search-Tree)]]
