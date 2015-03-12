@@ -4,6 +4,8 @@
     [There will be no official testcase for the same issue on the `recommend` command](https://ilias.studium.kit.edu/ilias.php?ref_id=366572&cmdClass=ilobjforumgui&thr_pk=53302&pos_pk=196171&offset=0&cmd=viewThread&cmdNode=ed:5v&baseClass=ilRepositoryGUI#196171). However it is not clear if this applies to input file parsing as well.
   * Circles:
       * Test other circles that are valid because they consist of different edge types.
+  * More than one connected component
+  * Product with multiple parent categories
 * Invalid input files:
 * Command line arguments:
   * [\[pull 46\]] (https://github.com/jGleitz/JUnit-KIT/pull/46) Zero or more than one arguments must result in error message and program exit with code `1`
