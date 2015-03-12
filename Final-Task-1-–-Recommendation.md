@@ -9,5 +9,5 @@
   * [\[pull 41\]](https://github.com/jGleitz/JUnit-KIT/pull/41) Single-line input file
 * Invalid input files:
 * Command line arguments:
-  * Zero or more than one arguments must result in error message and program exit with code `1`
-  * Passing nonreadable path (such as a nonexistent file or a folder) must result in error message and program exit with code `1`
+  * [\[pull 46\]] (https://github.com/jGleitz/JUnit-KIT/pull/46) Zero or more than one arguments must result in error message and program exit with code `1`
+  * [\[pull 46\]] (https://github.com/jGleitz/JUnit-KIT/pull/46) Passing nonreadable path (such as a nonexistent file or a folder) must result in error message and program exit with code `1`.
