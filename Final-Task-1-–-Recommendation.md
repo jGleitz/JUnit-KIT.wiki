@@ -6,6 +6,8 @@
       * Test other circles that are valid because they consist of different edge types.
   * More than one connected component
   * Product with multiple parent categories
+  * Test edges for <pre>A contains B
+A contains B</pre>
 * Invalid input files:
 * Command line arguments:
   * [\[pull 46\]] (https://github.com/jGleitz/JUnit-KIT/pull/46) Zero or more than one arguments must result in error message and program exit with code `1`
