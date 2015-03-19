@@ -1,6 +1,8 @@
 # Configuring Eclipse to use the tests
 ### 0. Get the tests
 Download the tests and save them to a folder on your disk. You can get them either using ``git``, from the ownCloud (contact Joshua Gleitze) or simply [download them as a ZIP](https://github.com/jGleitz/JUnit-KIT/archive/master.zip).
+
+Make sure you have a JDK (and not just a JRE) installed!
 ## 1. Add the tests to your project
 First, you'll have to add the tests and the JUnit library to your project:
  1. Right click on your project and hit _Properties_<br>
@@ -49,3 +51,6 @@ First, you'll have to add the tests and the JUnit library to your project:
 [<img src="http://files.joshuagleitze.de/JUnit-Kit-images/how-to-use/3/04.png" alt="Happy Testing!" width="600" />](http://files.joshuagleitze.de/JUnit-Kit-images/how-to-use/3/04.png)
  1. The next time you want to run the test, you can just select it from the drop down menu of the Play button
 [<img src="http://files.joshuagleitze.de/JUnit-Kit-images/how-to-use/3/05.png" alt="the run configuration is now in your favorites" width="600" />](http://files.joshuagleitze.de/JUnit-Kit-images/how-to-use/3/05.png)
+
+## 4. More options
+Each test method has a timeout, that aborts the method if your program gets stuck. It's set to 5 seconds per default. You can change this setting through the VM arguments, too, using `-Dtimeout=X`, where `X` is the number of milliseconds you want to set the timeout to. Set `X` to `0` to disable the timeout completely.
