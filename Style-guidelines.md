@@ -1,6 +1,6 @@
 To provide good readability of your tests, please stick to the following style guidelines:
 
-## Use our formatte config
+## Use our formatter config
 The repository contains xml configuration files for the Eclipse Formatter tool. Please import it and apply it before commiting!
 
 ## One method for one thing
