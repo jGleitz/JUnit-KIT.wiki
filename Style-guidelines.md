@@ -1,7 +1,7 @@
 To provide good readability of your tests, please stick to the following style guidelines:
 
-## Use our formatter & cleanup config
-The repository contains xml configuration files for the Eclipse Formatter and Cleanup tool. Please import and use them!
+## Use our formatte config
+The repository contains xml configuration files for the Eclipse Formatter tool. Please import it and apply it before commiting!
 
 ## One method for one thing
 Create exactly one method to test one thing. 
