@@ -1,5 +1,6 @@
 ## How to use
 To set up the tests, see [[How To Use|Using the tests in Eclipse]]
+To generate nice HTML output, see [[Generating HTML output|Genrating-HTML-output]]
 
 ## How to write
 We set up a very brief introduction, see [[Writing Tests|Writing-tests]]. Maybe it will be extended at a later point. [Our Javadoc](http://jgleitz.github.io/JUnit-KIT/doc/) and existing tests should be your main source of information.
