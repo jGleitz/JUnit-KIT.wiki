@@ -6,3 +6,6 @@ If you want to generate HTML output of your program, use the `-DoutputFile=path`
 The `outputFile` parameter supports this variables:
  * `%testname` – the test's name
  * `%datetime` – a timestamp
+
+![Example 1 of the HTML output](http://files.joshuagleitze.de/JUnit-Kit-images/html-output/htmloutput1.png)
+![Example 2 of the HTML output](http://files.joshuagleitze.de/JUnit-Kit-images/html-output/htmloutput2.png)
