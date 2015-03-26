@@ -1,5 +1,5 @@
 ## How to use
-To set up the tests, see [[How To Use|Using the tests in Eclipse]]
+To set up the tests, see [[How To Use|Using the tests in Eclipse]]<br>
 To generate nice HTML output, see [[Generating HTML output|Genrating-HTML-output]]
 
 ## How to write
