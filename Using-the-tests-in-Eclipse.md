@@ -55,4 +55,4 @@ First, you'll have to add the tests and the JUnit library to your project:
 ## 4. More options
 Each test method has a timeout, that aborts the method if your program gets stuck. It's set to 5 seconds per default. You can change this setting through the VM arguments, too, using `-Dtimeout=X`, where `X` is the number of milliseconds you want to set the timeout to. Set `X` to `0` to disable the timeout completely.
 
-If you want to look deeper into how your program behaves, see [[HTML output|Genrating-HTML-output]]
+If you want to look deeper into how your program behaves, see [[HTML output|Generating-HTML-output]]
