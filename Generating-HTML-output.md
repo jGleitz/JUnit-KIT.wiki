@@ -1,4 +1,4 @@
-The tests we write provide detailed error messages. Nevertheless, one sometimes might like to look at the tested class' output in a whole, including succeeded tests. We know offer a detailed HTML output of test runs.
+The tests we write provide detailed error messages. Nevertheless, one sometimes might like to look at the tested class' output in a whole, including succeeded tests. We now offer a detailed HTML output of test runs.
 
 ## How to use
 If you want to generate HTML output of your program, use the `-DoutputFile=path` JVM option in your run configuration. A good start would be `-DoutputFile=%testname`, which will generate a file `NameOfTest.html` in your project folder after each test run. 
